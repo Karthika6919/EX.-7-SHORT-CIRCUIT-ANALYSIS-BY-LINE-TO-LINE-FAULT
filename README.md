@@ -27,7 +27,13 @@ neglected.
 3. Let I o=0 and find fault current I 1= (E)/ (Zkk1+Z 2+I ) and I 2=-I. 
 4. Find fault MVA for the specified bus and print the calculated value. 
 5. Stop the execution.
-# CIRCUIT DIAGRAM: 
+# CIRCUIT DIAGRAM:
+<img width="898" height="302" alt="image" src="https://github.com/user-attachments/assets/14390eb6-6d84-48af-95f9-a8386f0035fb" />
+
+
+
 # OUTPUT:
+<img width="936" height="370" alt="image" src="https://github.com/user-attachments/assets/586d91bf-e0d6-417a-becb-12682cd771cd" />
+
 # RESULT:
 Thus short circuit analysis by line to line fault is performed in etap software and the output is verified.
